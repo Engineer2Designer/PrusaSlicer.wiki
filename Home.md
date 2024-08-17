@@ -3,7 +3,7 @@ install
 首先下載 [PrusaSlicer-2.8.0+win64-E2D.tw](https://github.com/Engineer2Designer/PrusaSlicer/releases/download/version_2.8.0/PrusaSlicer-2.8.0+win64-E2D.tw.zip)解壓縮後在執行目錄底下的 prusa-slicer.exe 應用程式.首次執行會先進入到 配置嚮導 的設置精靈頁面中.
 ![配置嚮導](https://github.com/user-attachments/assets/12dc0503-2aea-4a0a-bd35-6c2f7cd8e9f7)
 
-按下 (N) 下一步>  註冊登入Prusa , 看你是否要在Pruas 註冊,不管你有沒有註冊都不會影響PrusaSlice 切片軟體的使用.只是註冊會常收到Prusq 的廣告.
+按下 (N) 下一步>  註冊登入Prusa , 看你是否要在Pruas註冊,不管你有沒有註冊都不會影響 PrusaSlice切片軟體的使用.只是註冊會常收到Prusa的廣告.
 ![註冊登入](https://github.com/user-attachments/assets/d5d91e8d-58a7-4a23-a95a-20eeed8307fa)
 
 按下 (N) 下一步> 只需勾選 Other FFF 就行
