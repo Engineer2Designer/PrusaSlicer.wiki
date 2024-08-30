@@ -15,7 +15,7 @@
  
 
 選擇印表機
-[如果您在設定精靈](https://help.prusa3d.com/article/configuration-wizard_1754)中僅選擇了一台印表機和噴嘴尺寸，則您已經選擇了正確的印表機。如果您選擇匯入多個印表機設定文件，請從右側面板的下拉式選單中選擇您想要使用的一個。
+[如果您在設定精靈](https://github.com/Engineer2Designer/PrusaSlicer/wiki#install)中僅選擇了一台印表機和噴嘴尺寸，則您已經選擇了正確的印表機。如果您選擇匯入多個印表機設定文件，請從右側面板的下拉式選單中選擇您想要使用的一個。
 
 
 
