@@ -1,12 +1,14 @@
 模型導入
 首先，您必須匯入模型。您可以將其直接拖曳到 PrusaSlicer 視窗中，使用頂部工具列中的「新增」按鈕或選擇「檔案」-「匯入」。
 
+![import_optimized](https://github.com/user-attachments/assets/743a7c54-e93b-4f39-9b9d-5ff11e6a2a73)
+
 支援的 3D 格式包括 STL、STEP、3MF、OBJ 和 AMF。
-
-
 
 模型定位
 匯入後您的模型可能方向不正確。如果是這種情況，您可以使用旋轉工具 右手動調整物件的方向。選擇旋轉軸時，可以使用短參考線以 5 度增量旋轉，或使用長參考線以 45 度增量旋轉。
+
+![orientation_optimized](https://github.com/user-attachments/assets/a5b65a2b-e0d1-4947-b7c4-902b75865a2f)
 
 或者，您可以使用「放置在面上」 工具。當您選擇它時，模型上會出現幾個白色平面。點擊白色平面會將其與虛擬列印床對齊。
 
