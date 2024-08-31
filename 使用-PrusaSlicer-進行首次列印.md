@@ -1,5 +1,5 @@
 ### 模型導入
-首先，您必須匯入模型。您可以將其直接拖曳到 PrusaSlicer 視窗中，使用頂部工具列中的「新增」按鈕或選擇「檔案」-「匯入」。
+首先，您必須匯入模型。您可以將其直接拖曳到 PrusaSlicer 視窗中，使用頂部工具列中的「選擇」按鈕選擇「檔案」-「匯入」。
 ![import_optimized](https://github.com/user-attachments/assets/ba3a5ced-8b7e-4044-9823-ec234a4e176b)
 支援的 3D 格式包括 STL、STEP、3MF、OBJ 和 AMF。
 
