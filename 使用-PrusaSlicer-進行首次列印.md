@@ -24,13 +24,14 @@
 ![print_settings](https://github.com/user-attachments/assets/ce98bfab-e4a8-4bfd-a9de-3185d97eb9c60)
 
 
-### 支援
+### 支撐
 由於每一層都位於前一層之上，因此可能需要在零件下方列印支撐結構，否則該支撐結構將在半空中列印。此外，印表機很難再現非常陡峭的懸垂。 PrusaSlicer 可以偵測放置支撐的位置並自動產生它們。若要開啟支撐，請從右側面板的下拉式選單中選擇「支撐：無所不在」或「支撐：僅在列印平台上」。
 ![supports](https://github.com/user-attachments/assets/911ad999-6c64-4f9b-9a69-53d6bb500394)
 需要支撐的模型（左），已產生支撐的模型（右）
 
-填充
+### 填充
 物體通常不是實心列印的，但也不是空心的。稀疏填滿圖案用於填滿模型內部。填充物的主要目的是為頂層提供內部支撐結構，並提高印刷品的機械性能。另一方面，我們通常希望盡可能少地填充，以減少列印時間和材料消耗。
+![infill](https://github.com/user-attachments/assets/ce8e2def-3fc2-4ffa-851c-20dc329280de)
 填充量可以在右側面板中調整。一般來說，15% 左右的值效果很好。
 
 
