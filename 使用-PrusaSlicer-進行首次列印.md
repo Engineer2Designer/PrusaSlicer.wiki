@@ -1,36 +1,26 @@
-模型導入
+### 模型導入
 首先，您必須匯入模型。您可以將其直接拖曳到 PrusaSlicer 視窗中，使用頂部工具列中的「新增」按鈕或選擇「檔案」-「匯入」。
 ![import_optimized](https://github.com/user-attachments/assets/ba3a5ced-8b7e-4044-9823-ec234a4e176b)
-
-
 支援的 3D 格式包括 STL、STEP、3MF、OBJ 和 AMF。
 
-模型定位
-匯入後您的模型可能方向不正確。如果是這種情況，您可以使用旋轉工具 右手動調整物件的方向。選擇旋轉軸時，可以使用短參考線以 5 度增量旋轉，或使用長參考線以 45 度增量旋轉。
+### 模型定位
+匯入後您的模型可能方向不正確。如果是這種情況，您可以使用「放置在面上」 工具。當您選擇它時，模型上會出現幾個白色平面。點擊白色平面會將其與虛擬列印床對齊。
 ![orientation_optimized](https://github.com/user-attachments/assets/e9b1ed8a-e007-455e-9e90-bec9d9515217)
+或者，您可以使用旋轉工具 右手動調整物件的方向。選擇旋轉軸時，可以使用短參考線以 5 度增量旋轉，或使用長參考線以 45 度增量旋轉。
 
-或者，您可以使用「放置在面上」 工具。當您選擇它時，模型上會出現幾個白色平面。點擊白色平面會將其與虛擬列印床對齊。
+### 選擇印表機
+[如果您在設定精靈](https://github.com/Engineer2Designer/PrusaSlicer/wiki#install)中僅選擇了一台印表機和噴嘴尺寸，則您已經選擇了正確的印表機。如果您選擇匯入多個印表機設定文件，請從右側面板的下拉式選單中選擇您想要使用的一個。![printer_select](https://github.com/user-attachments/assets/ee273af5-0961-44f2-aac2-3ed991cc37c6)
 
-
-
- 
-
-選擇印表機
-[如果您在設定精靈](https://github.com/Engineer2Designer/PrusaSlicer/wiki#install)中僅選擇了一台印表機和噴嘴尺寸，則您已經選擇了正確的印表機。如果您選擇匯入多個印表機設定文件，請從右側面板的下拉式選單中選擇您想要使用的一個。
-
-
-
-選材
+### 選材
 不同的材料需要不同的列印溫度、列印速度、冷卻和各種其他設定。幸運的是，PrusaSlicer 附帶了許多不同材質的預設，因此您只需從右側面板的下拉式選單中選擇一種即可。
+![filament_selection](https://github.com/user-attachments/assets/30a9698b-9869-4cf0-8369-b2ba998051bd)
 
-
-
-選擇列印設定檔/層高
+### 選擇列印設定檔/層高
 透過調整各個列印層的高度，您可以平衡列印品質和列印時間。 PrusaSlicer 有多種列印設定檔可供選擇。首先，我們建議使用 0.15 或 0.2 毫米層，因為它們可以在合理的列印時間內提供非常好的列印品質。
+![print_settings](https://github.com/user-attachments/assets/ce98bfab-e4a8-4bfd-a9de-3185d97eb9c60
 
 
-
-支援
+### 支援
 由於每一層都位於前一層之上，因此可能需要在零件下方列印支撐結構，否則該支撐結構將在半空中列印。此外，印表機很難再現非常陡峭的懸垂。 PrusaSlicer 可以偵測放置支撐的位置並自動產生它們。若要開啟支撐，請從右側面板的下拉式選單中選擇「支撐：無所不在」或「支撐：僅在列印平台上」。
 
 
