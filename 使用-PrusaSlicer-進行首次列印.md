@@ -49,3 +49,5 @@ PrusaSlicer 會自動偵測您是否插入了 SD 卡、USB 隨身碟或其他可
 
 如果偵測到多個 SD 卡或 USB 隨身碟，則會在上次造訪的可移動媒體上開啟檔案對話方塊。
 將 G 代碼匯出到可移動媒體後，匯出 G 代碼按鈕旁邊會顯示彈出按鈕，該按鈕將安全地斷開裝置連接。
+
+切片中的[招財貓](https://www.thingiverse.com/thing:923108)是由 [bs3](https://www.thingiverse.com/bs3)智慧財產許可[共享 - 署名 - 非商業 - 相同方式共享](https://creativecommons.org/licenses/by-nc-sa/4.0/)授權。
